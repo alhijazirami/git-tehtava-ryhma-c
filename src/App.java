@@ -21,6 +21,13 @@ class  Auto {
 
     }
 
+    
+//Jarruta-metodi(funktio)
+    public void jarruta() {
+        
+        System.out.println("Auto jarruttaa.");
+    }
+
 }
 
 
